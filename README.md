@@ -6,13 +6,13 @@ Simple command-line quiz written in Python. Prompts multiple-choice questions an
 
 - Python 3.8+
 
-Run
+##Run
 From the project folder (PowerShell or terminal):
 python `Quiz%20game.py`
 Consider renaming Quiz%20game.py to quiz_game.py (no spaces) and run:
 python quiz_game.py
 
-Usage
+##Usage
 Enter one of A, B, C, or D (case-insensitive) when prompted.
 The script displays whether each answer is correct and prints the final score as a percentage.
 Quick fixes & suggestions
@@ -24,7 +24,7 @@ Ensure data consistency: len(questions), len(options), and len(answers) should m
 Consider computing score as round(score / len(questions) * 100) for clearer output.
 Rename file to a safe filename like quiz_game.py.
 
-Troubleshooting
+##Troubleshooting
 If nothing appears, confirm you run the script with the correct Python interpreter and that the terminal is focused.
 If answers or options misalign, check the tuples in questions, options, and answers for order mistakes.
 
